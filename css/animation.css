@@ -1,0 +1,128 @@
+/* ─────────────────────────────────────
+   animations.css — keyframes & classes
+   JS adds .visible to trigger these.
+───────────────────────────────────── */
+
+/* ── Keyframes ── */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.5;
+        transform: scale(1.4);
+    }
+}
+
+@keyframes floatBubble {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* ── Hero entrance — staggered via JS delays ── */
+.hero-left .hero-eyebrow,
+.hero-left .hero-headline,
+.hero-left .hero-summary,
+.hero-left .hero-cta,
+.hero-left .hero-skills {
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.hero-left .hero-eyebrow {
+    animation-delay: 0.10s;
+}
+
+.hero-left .hero-headline {
+    animation-delay: 0.22s;
+}
+
+.hero-left .hero-summary {
+    animation-delay: 0.36s;
+}
+
+.hero-left .hero-cta {
+    animation-delay: 0.48s;
+}
+
+.hero-left .hero-skills {
+    animation-delay: 0.58s;
+}
+
+.hero-right {
+    opacity: 0;
+    animation: fadeUp 0.8s 0.30s ease forwards;
+}
+
+/* ── Floating bubbles (continuous) ── */
+.bubble-top {
+    animation: floatBubble 3.5s ease-in-out infinite;
+}
+
+.bubble-bottom {
+    animation: floatBubble 3.5s 1.75s ease-in-out infinite;
+}
+
+/* ── Scroll-triggered fade-up ── */
+/* Applied by animations.js using IntersectionObserver */
+.fade-up {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger siblings — JS adds --delay on each element */
+.fade-up[style*="--delay"] {
+    transition-delay: var(--delay, 0s);
+}
+
+/* ── Timeline item entrance ── */
+.tl-item {
+    opacity: 0;
+    transform: translateX(-12px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.tl-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+}

@@ -1,0 +1,310 @@
+/* ─────────────────────────────────────
+   hero.css — home / landing section
+───────────────────────────────────── */
+
+#home {
+    min-height: 100vh;
+    padding-top: calc(var(--nav-h) + 80px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    max-width: var(--max-w);
+    margin: 0 auto;
+    position: relative;
+}
+
+/* ── Decorative background blobs ── */
+#home::before,
+#home::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+#home::before {
+    width: 520px;
+    height: 520px;
+    background: rgba(124, 58, 237, 0.15);
+    top: 5%;
+    left: -10%;
+}
+
+#home::after {
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 107, 53, 0.12);
+    bottom: 10%;
+    right: -5%;
+}
+
+.hero-left {
+    position: relative;
+    z-index: 1;
+}
+
+/* ── Eyebrow badge ── */
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent3);
+    background: var(--accent3-glow);
+    border: 1px solid rgba(6, 214, 160, 0.3);
+    padding: 0.4rem 0.9rem;
+    border-radius: var(--radius-pill);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 20px var(--accent3-glow);
+}
+
+.hero-eyebrow::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent3);
+    animation: pulse 2s infinite;
+    box-shadow: 0 0 6px var(--accent3);
+}
+
+/* ── Headline ── */
+.hero-headline {
+    font-family: var(--font-serif);
+    font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+}
+
+.hero-headline em {
+    font-style: italic;
+    color: var(--accent);
+    text-shadow: 0 0 40px rgba(255, 107, 53, 0.4);
+}
+
+/* ── Summary ── */
+.hero-summary {
+    font-size: 1.05rem;
+    color: var(--ink-muted);
+    max-width: 46ch;
+    margin-bottom: 2.5rem;
+    line-height: 1.85;
+}
+
+/* ── CTA ── */
+.hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+}
+
+/* ── Skill chips — each a different color ── */
+.hero-skills {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.hero-skills-label {
+    font-size: 0.72rem;
+    color: var(--ink-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-right: 0.2rem;
+}
+
+/* Base chip */
+.skill-chip {
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: default;
+}
+
+.skill-chip:hover {
+    transform: translateY(-2px);
+}
+
+/* Colored variants — cycle through accents */
+.skill-chip:nth-child(1) {
+    background: rgba(255, 107, 53, 0.12);
+    border-color: rgba(255, 107, 53, 0.3);
+    color: #ff6b35;
+}
+
+.skill-chip:nth-child(2) {
+    background: rgba(124, 58, 237, 0.12);
+    border-color: rgba(124, 58, 237, 0.3);
+    color: #a78bfa;
+}
+
+.skill-chip:nth-child(3) {
+    background: rgba(6, 214, 160, 0.10);
+    border-color: rgba(6, 214, 160, 0.3);
+    color: #06d6a0;
+}
+
+.skill-chip:nth-child(4) {
+    background: rgba(255, 209, 102, 0.10);
+    border-color: rgba(255, 209, 102, 0.3);
+    color: #ffd166;
+}
+
+.skill-chip:nth-child(5) {
+    background: rgba(255, 107, 53, 0.12);
+    border-color: rgba(255, 107, 53, 0.3);
+    color: #ff6b35;
+}
+
+/* ── Right: photo frame ── */
+.hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.photo-frame {
+    position: relative;
+    width: min(360px, 90%);
+}
+
+/* Animated gradient ring behind photo */
+.photo-bg-shape {
+    position: absolute;
+    inset: -20px;
+    border-radius: 40% 60% 55% 45% / 45% 45% 55% 55%;
+    background: conic-gradient(from 0deg,
+            var(--accent2),
+            var(--accent),
+            var(--gold),
+            var(--accent3),
+            var(--accent2));
+    opacity: 0.35;
+    z-index: 0;
+    animation: rotateBg 8s linear infinite;
+    filter: blur(2px);
+}
+
+.photo-border {
+    position: absolute;
+    inset: -3px;
+    border-radius: 30px;
+    background: conic-gradient(from 180deg,
+            var(--accent), var(--accent2), var(--accent3), var(--accent));
+    z-index: 0;
+    opacity: 0.7;
+    animation: rotateBg 6s linear infinite reverse;
+}
+
+.photo-img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #1a1f35;
+    margin: 3px;
+    width: calc(100% - 6px);
+}
+
+/* ── Stat bubbles ── */
+.hero-stat-bubble {
+    position: absolute;
+    border-radius: var(--radius);
+    padding: 0.75rem 1.1rem;
+    z-index: 3;
+    border: 1px solid var(--line-bright);
+    backdrop-filter: blur(12px);
+}
+
+.bubble-top {
+    top: 10%;
+    right: -14%;
+    background: rgba(124, 58, 237, 0.25);
+    border-color: rgba(124, 58, 237, 0.4);
+    box-shadow: 0 0 24px rgba(124, 58, 237, 0.3);
+}
+
+.bubble-bottom {
+    bottom: 14%;
+    left: -12%;
+    background: rgba(6, 214, 160, 0.2);
+    border-color: rgba(6, 214, 160, 0.35);
+    box-shadow: 0 0 24px rgba(6, 214, 160, 0.25);
+}
+
+.bubble-number {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1;
+}
+
+.bubble-top .bubble-number {
+    color: #c4b5fd;
+}
+
+.bubble-bottom .bubble-number {
+    color: var(--accent3);
+}
+
+.bubble-text {
+    font-size: 0.7rem;
+    color: var(--ink-muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 860px) {
+    #home {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: calc(var(--nav-h) + 40px);
+    }
+
+    .hero-right {
+        display: none;
+    }
+
+    .hero-cta {
+        justify-content: center;
+    }
+
+    .hero-skills {
+        justify-content: center;
+    }
+
+    .hero-summary {
+        max-width: 100%;
+    }
+}
+
+@keyframes rotateBg {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

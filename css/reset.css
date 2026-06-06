@@ -1,0 +1,161 @@
+/* ─────────────────────────────────────
+   reset.css — base resets & body setup
+───────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    overflow-x: hidden;
+    /* Subtle noise texture over dark bg */
+    background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(124, 58, 237, 0.25) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 30% at 90% 80%, rgba(255, 107, 53, 0.12) 0%, transparent 60%);
+}
+
+img,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+}
+
+/* ── Shared section spacing ── */
+section {
+    padding: 100px 5vw;
+}
+
+/* Alternate section bg */
+section:nth-child(even) {
+    background: var(--bg-section);
+}
+
+/* ── Section label (eyebrow) ── */
+.section-label {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent3);
+    background: var(--accent3-glow);
+    border: 1px solid rgba(6, 214, 160, 0.25);
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-pill);
+    margin-bottom: 1rem;
+}
+
+/* ── Section heading ── */
+.section-heading {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 2.5rem;
+}
+
+/* Colored word inside headings */
+.section-heading span {
+    color: var(--accent);
+}
+
+/* ── Subsection heading ── */
+.subsection-heading {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 2.5rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.subsection-heading::before {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+/* ── Buttons ── */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.6rem;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.22s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 0 24px var(--accent-glow);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 36px rgba(255, 107, 53, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line-bright);
+}
+
+.btn-outline:hover {
+    border-color: var(--accent3);
+    color: var(--accent3);
+    box-shadow: 0 0 18px var(--accent3-glow);
+}
+
+/* ── Footer ── */
+#footer {
+    text-align: center;
+    padding: 2.5rem;
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    border-top: 1px solid var(--line);
+    line-height: 2;
+    background: #080b14;
+}

@@ -1,0 +1,58 @@
+/* ──────────────────────────────────────
+   variables.css — design tokens
+   VIBRANT edition — deep navy bg with
+   electric accents. Change here only.
+────────────────────────────────────── */
+
+:root {
+
+    /* ── Core Palette ── */
+    --ink: #f0eee8;
+    /* light text on dark bg      */
+    --ink-muted: #a09e9a;
+    /* muted text                 */
+    --bg: #0c0f1a;
+    /* deep navy-black background */
+    --bg-card: #131929;
+    /* slightly lighter card bg   */
+    --bg-section: #0f1420;
+    /* alternate section bg       */
+
+    /* ── Accent Colors ── */
+    --accent: #ff6b35;
+    /* hot orange — primary       */
+    --accent2: #7c3aed;
+    /* electric violet — secondary*/
+    --accent3: #06d6a0;
+    /* neon mint — tertiary       */
+    --gold: #ffd166;
+    /* warm yellow highlight      */
+
+    /* ── Glow versions (for shadows/bg tints) ── */
+    --accent-glow: rgba(255, 107, 53, 0.18);
+    --accent2-glow: rgba(124, 58, 237, 0.18);
+    --accent3-glow: rgba(6, 214, 160, 0.15);
+    --gold-glow: rgba(255, 209, 102, 0.15);
+
+    /* ── Border ── */
+    --line: rgba(255, 255, 255, 0.08);
+    --line-bright: rgba(255, 255, 255, 0.15);
+
+    /* ── Typography ── */
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+
+    /* ── Layout ── */
+    --nav-h: 64px;
+    --max-w: 1200px;
+    --radius: 12px;
+    --radius-sm: 8px;
+    --radius-pill: 100px;
+
+    /* ── Spacing scale ── */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2.5rem;
+    --space-xl: 4rem;
+}

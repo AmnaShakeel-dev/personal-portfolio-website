@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Chen — Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheets (chunked) -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════ NAV ═══════════ -->
+    <nav id="navbar">
+        <a href="#home" class="nav-logo">Alex<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-hamburger" id="menuBtn" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ═══════════ HOME ═══════════ -->
+    <section id="home">
+        <div class="hero-left">
+            <div class="hero-eyebrow">Available for freelance</div>
+
+            <h1 class="hero-headline">
+                Crafting digital<br />
+                <em>experiences</em><br />
+                that matter.
+            </h1>
+
+            <p class="hero-summary">
+                I'm Alex Chen, a full-stack web developer with 5+ years building products
+                people love. I turn complex ideas into clean, accessible, and fast interfaces.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">View My Work →</a>
+                <a href="#about" class="btn btn-outline">About Me</a>
+            </div>
+
+            <div class="hero-skills">
+                <span class="hero-skills-label">Stack:</span>
+                <span class="skill-chip">React</span>
+                <span class="skill-chip">Node.js</span>
+                <span class="skill-chip">TypeScript</span>
+                <span class="skill-chip">PostgreSQL</span>
+                <span class="skill-chip">AWS</span>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="photo-frame">
+                <div class="photo-bg-shape"></div>
+                <div class="photo-border"></div>
+                <div class="photo-img">
+                    <!-- Replace src with your actual photo -->
+                    <svg viewBox="0 0 380 507" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="380" height="507" fill="#d9cfc5" />
+                        <path d="M60 507 Q80 400 190 370 Q300 400 320 507Z" fill="#2d5a4f" />
+                        <rect x="166" y="290" width="48" height="80" rx="12" fill="#c8a882" />
+                        <ellipse cx="190" cy="240" rx="80" ry="90" fill="#c8a882" />
+                        <path d="M110 210 Q110 120 190 118 Q270 120 270 210 Q260 145 190 142 Q120 145 110 210Z"
+                            fill="#2a1f14" />
+                        <circle cx="162" cy="238" r="9" fill="#2a1f14" />
+                        <circle cx="218" cy="238" r="9" fill="#2a1f14" />
+                        <circle cx="165" cy="235" r="3" fill="#fff" />
+                        <circle cx="221" cy="235" r="3" fill="#fff" />
+                        <path d="M151 222 Q162 217 173 222" stroke="#2a1f14" stroke-width="3" fill="none"
+                            stroke-linecap="round" />
+                        <path d="M207 222 Q218 217 229 222" stroke="#2a1f14" stroke-width="3" fill="none"
+                            stroke-linecap="round" />
+                        <path d="M185 250 Q182 266 190 270 Q198 266 195 250" stroke="#b0916e" stroke-width="2"
+                            fill="none" stroke-linecap="round" />
+                        <path d="M172 288 Q190 302 208 288" stroke="#8a6040" stroke-width="2.5" fill="none"
+                            stroke-linecap="round" />
+                        <path d="M162 370 L148 420 L190 390 L232 420 L218 370 L190 385Z" fill="#1e3f36" />
+                    </svg>
+                </div>
+
+                <div class="hero-stat-bubble bubble-top">
+                    <div class="bubble-number">5+</div>
+                    <div class="bubble-text">Years exp.</div>
+                </div>
+                <div class="hero-stat-bubble bubble-bottom">
+                    <div class="bubble-number">40+</div>
+                    <div class="bubble-text">Projects shipped</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section id="about">
+        <div class="about-inner">
+            <p class="section-label">Who I am</p>
+            <h2 class="section-heading">About Me</h2>
+
+            <div class="about-grid">
+
+                <!-- Left: portrait + quote -->
+                <div class="about-left">
+                    <div class="about-portrait">
+                        <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="150" cy="150" r="150" fill="#d9cfc5" />
+                            <ellipse cx="150" cy="130" rx="62" ry="70" fill="#c8a882" />
+                            <path d="M88 116 Q88 56 150 54 Q212 56 212 116 Q204 68 150 66 Q96 68 88 116Z"
+                                fill="#2a1f14" />
+                            <circle cx="128" cy="128" r="8" fill="#2a1f14" />
+                            <circle cx="172" cy="128" r="8" fill="#2a1f14" />
+                            <circle cx="130" cy="125" r="3" fill="#fff" />
+                            <circle cx="174" cy="125" r="3" fill="#fff" />
+                            <path d="M138 168 Q150 178 162 168" stroke="#8a6040" stroke-width="2.5" fill="none"
+                                stroke-linecap="round" />
+                            <rect x="120" y="200" width="60" height="50" rx="10" fill="#c8a882" />
+                            <path d="M50 300 Q70 240 150 220 Q230 240 250 300Z" fill="#2d5a4f" />
+                        </svg>
+                    </div>
+                    <blockquote class="about-quote">
+                        "I believe good code is a form of craftsmanship — written not just to run,
+                        but to be read, extended, and understood."
+                    </blockquote>
+                </div>
+
+                <!-- Right: bio, education, experience, skills -->
+                <div class="about-right">
+
+                    <p class="bio-text">
+                        Hey there! I'm Alex, a full-stack developer based in San Francisco. I graduated with a
+                        B.Sc. in Computer Science from UC Berkeley (2019) and have since worked across startups
+                        and mid-size companies — building everything from marketing landing pages to complex
+                        SaaS dashboards processing millions of rows daily.
+                    </p>
+                    <p class="bio-text">
+                        My sweet spot is the intersection of thoughtful UI and performant back-end architecture.
+                        When I'm not pushing commits, I contribute to open source, mentor junior devs, and
+                        obsess over coffee brewing ratios.
+                    </p>
+
+                    <!-- Education -->
+                    <h3 class="subsection-heading">Education</h3>
+
+                    <div class="edu-card">
+                        <div class="edu-icon">🎓</div>
+                        <div>
+                            <div class="edu-degree">B.Sc. Computer Science</div>
+                            <div class="edu-school">University of California, Berkeley</div>
+                            <div class="edu-year">2015 – 2019 · GPA 3.8</div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="edu-icon">📜</div>
+                        <div>
+                            <div class="edu-degree">AWS Certified Solutions Architect</div>
+                            <div class="edu-school">Amazon Web Services</div>
+                            <div class="edu-year">2021 · Associate Level</div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card">
+                        <div class="edu-icon">⚡</div>
+                        <div>
+                            <div class="edu-degree">Full-Stack Web Development Bootcamp</div>
+                            <div class="edu-school">App Academy, San Francisco</div>
+                            <div class="edu-year">2019 · Intensive 24-week program</div>
+                        </div>
+                    </div>
+
+                    <!-- Experience -->
+                    <h3 class="subsection-heading">Experience</h3>
+
+                    <div class="timeline">
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-year">2022 – Present</div>
+                            <div class="tl-role">Senior Frontend Engineer</div>
+                            <div class="tl-org">Notion · San Francisco, CA</div>
+                            <div class="tl-desc">
+                                Leading UI architecture for the editor team. Reduced first contentful paint by 38%
+                                through lazy-loading refactor. Mentoring a team of 4 junior engineers.
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-year">2020 – 2022</div>
+                            <div class="tl-role">Full-Stack Developer</div>
+                            <div class="tl-org">Stripe · Remote</div>
+                            <div class="tl-desc">
+                                Built merchant dashboard features serving 2M+ users. Owned the reporting module
+                                end-to-end — React frontend, Node/PostgreSQL backend.
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-year">2019 – 2020</div>
+                            <div class="tl-role">Junior Web Developer</div>
+                            <div class="tl-org">Arc · San Francisco, CA</div>
+                            <div class="tl-desc">
+                                Shipped responsive landing pages, A/B tests, and a custom CMS editor used
+                                by 15 content writers daily.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <h3 class="subsection-heading">Technical Skills</h3>
+
+                    <div class="skills-grid">
+                        <div class="skill-bar" data-level="95">
+                            <div class="skill-bar-name">React / Next.js</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="90">
+                            <div class="skill-bar-name">TypeScript</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="85">
+                            <div class="skill-bar-name">Node.js</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="80">
+                            <div class="skill-bar-name">PostgreSQL</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="75">
+                            <div class="skill-bar-name">AWS / Cloud</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="88">
+                            <div class="skill-bar-name">CSS / Design</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="72">
+                            <div class="skill-bar-name">Docker / CI</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar" data-level="78">
+                            <div class="skill-bar-name">GraphQL</div>
+                            <div class="skill-bar-track">
+                                <div class="skill-bar-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- /about-right -->
+            </div><!-- /about-grid -->
+        </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer id="footer">
+        <p>More sections coming — Projects · Contact</p>
+        <p>© 2025 Alex Chen · Built step by step</p>
+    </footer>
+
+    <!-- Scripts (chunked) -->
+    <script src="js/nav.js"></script>
+    <script src="js/skillbars.js"></script>
+    <script src="js/animations.js"></script>
+
+</body>
+
+</html>
